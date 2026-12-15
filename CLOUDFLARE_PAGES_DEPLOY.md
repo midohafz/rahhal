@@ -12,7 +12,7 @@ This repository is a plain static HTML website. It does not require Node.js, a f
 - Root directory: `/` (repository root)
 - Environment variables: none
 
-Cloudflare Pages will provide a free `*.pages.dev` HTTPS address after the first successful deployment. A suggested project name is `rahhal-egypt`, if available.
+Cloudflare Pages will provide a free `*.pages.dev` HTTPS address after the first successful deployment. A suggested project name is `rahhal-egypt`, if available. The `pages.dev` suffix is listed in the Public Suffix List; Google's AdSense site rules allow subdomains on platform suffixes in that list, unlike arbitrary subdomains. This makes `rahhal-egypt.pages.dev` a much better fit for a separate AdSense site entry than the current GitHub Pages project path, but it does not guarantee AdSense approval.
 
 ## After the first deployment
 
