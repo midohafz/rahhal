@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://midohafz.github.io/rahhal/sitemap.xml
+Sitemap: https://rahhal-cn0.pages.dev/sitemap.xml
