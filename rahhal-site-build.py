@@ -2,7 +2,7 @@ import json, re, subprocess, os, shutil, html, urllib.parse as U
 
 SRC = '/mnt/user-data/outputs/rahhal-index.html'
 OUT = '/mnt/user-data/outputs/rahhal-site'
-SITE = 'https://midohafz.github.io/rahhal/'
+SITE = 'https://rahhal-cn0.pages.dev/'
 CJ = 'https://www.jdoqocy.com/click-101918477-14071241'   # رابط CJ العام (غيّره هنا فقط)
 DATE = '2026-11-07'
 OWNER = 'Mohamad Badawy Hafz'
