@@ -12,3 +12,9 @@
 
 /icons/*
   Cache-Control: public, max-age=2592000, immutable
+
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
