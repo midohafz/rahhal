@@ -1,0 +1,63 @@
+<!doctype html><html lang="de" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ägypten-Reisebudget-Rechner | Rahhal</title><meta name="description" content="Berechnen Sie Ihr Ägypten-Reisebudget für Hotels, Verpflegung, Transport, Aktivitäten und Flüge mit Ihren eigenen Preisen in ägyptischen Pfund."><meta name="robots" content="index,follow"><link rel="canonical" href="https://rahhal-cn0.pages.dev/de/budget-planner.html"><link rel="alternate" hreflang="ar" href="https://rahhal-cn0.pages.dev/budget-planner.html"><link rel="alternate" hreflang="en" href="https://rahhal-cn0.pages.dev/en/budget-planner.html"><link rel="alternate" hreflang="ru" href="https://rahhal-cn0.pages.dev/ru/budget-planner.html"><link rel="alternate" hreflang="de" href="https://rahhal-cn0.pages.dev/de/budget-planner.html"><meta property="og:title" content="Ägypten-Reisebudget-Rechner | Rahhal"><meta property="og:description" content="Berechnen Sie Ihr Ägypten-Reisebudget für Hotels, Verpflegung, Transport, Aktivitäten und Flüge mit Ihren eigenen Preisen in ägyptischen Pfund."><style>
+:root{--bg:#f4f7f8;--surface:#fff;--ink:#142a32;--muted:#586b72;--line:#d8e2e6;--brand:#0b6e7a;--soft:#e4f1f2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Segoe UI",Tahoma,Arial,sans-serif}
+.wrap{max-width:900px;margin:auto;padding:20px 16px 48px}a{color:var(--brand)}nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.hero{background:linear-gradient(135deg,#0b4453,#0b6e7a);color:#fff;border-radius:18px;padding:24px;margin:14px 0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px}h2{font-size:22px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{display:block;font-weight:650;margin-bottom:6px}.field{min-width:0}
+input{width:100%;min-height:46px;border:1px solid #aebfc5;border-radius:9px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}
+input:focus{outline:3px solid #9bd7dc;outline-offset:1px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button{border:0;border-radius:9px;background:var(--brand);color:#fff;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}
+button.secondary{background:#e4eef0;color:#17333b}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.result{background:#f3f8f8;border:1px solid var(--line);border-radius:10px;padding:13px}
+.result strong{display:block;font-size:20px;margin-top:4px}
+.big{background:#e4f1f2;border:1px solid #c7e0e3;border-radius:12px;padding:16px;margin:14px 0}
+.big strong{font-size:28px;display:block}
+.muted{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:var(--muted);font-size:14px}
+@media(max-width:600px){h1{font-size:25px}.wrap{padding:14px 12px 32px}}
+@media print{body{background:#fff}.wrap{max-width:none}.actions,nav,footer{display:none}.panel{break-inside:avoid}}
+</style></head><body><main class="wrap"><nav><a href="../index.html">← Rahhal-Startseite</a><a href="../budget-planner.html">العربية</a><a href="../en/budget-planner.html">English</a><a href="../ru/budget-planner.html">Русский</a></nav><header class="hero"><h1>Ägypten-Reisebudget berechnen</h1><p>Geben Sie Ihre eigenen Schätzungen für Unterkunft, Verpflegung, Transport und Aktivitäten ein. Der Rechner ermittelt das Gesamtbudget und die Kosten pro Reisendem in ägyptischen Pfund.</p></header><section class="panel"><form id="budget-form"><div class="grid"><div class="field"><label for="travellers">Anzahl der Reisenden</label><input id="travellers" name="travellers" type="number" min="1" step="1" value="2" required></div><div class="field"><label for="days">Reisetage</label><input id="days" name="days" type="number" min="1" step="1" value="7" required></div><div class="field"><label for="nights">Nächte</label><input id="nights" name="nights" type="number" min="0" step="1" value="6" required></div><div class="field"><label for="rooms">Hotelzimmer</label><input id="rooms" name="rooms" type="number" min="0" step="1" value="1" required></div><div class="field"><label for="hotel">Hotelzimmer pro Nacht (EGP)</label><input id="hotel" name="hotel" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="food">Verpflegung pro Person und Tag (EGP)</label><input id="food" name="food" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="transport">Lokaler Transport gesamt (EGP)</label><input id="transport" name="transport" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="activities">Aktivitäten pro Person für die Reise (EGP)</label><input id="activities" name="activities" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="flights">Flugtickets gesamt (EGP)</label><input id="flights" name="flights" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="extras">Sonstige Ausgaben (EGP)</label><input id="extras" name="extras" type="number" min="0" step="0.01" value="" ></div></div><div class="actions"><button type="submit">Budget berechnen</button><button class="secondary" type="reset">Schätzungen löschen</button><button class="secondary" id="print-btn" type="button">Schätzung drucken</button></div></form><p class="muted">Der Rechner läuft nur in Ihrem Browser. Ihre Eingaben werden nicht übertragen oder gespeichert; aktuelle Hotel- oder Flugpreise werden nicht abgerufen.</p></section><section class="panel" id="results" aria-live="polite"><h2>Ihre Budgetschätzung</h2><p class="muted" id="empty-message">Geben Sie mindestens eine Kostenschätzung ein, um das Budget anzuzeigen.</p><div id="result-content" hidden><div class="result-grid"><div class="result">Unterkunft<strong id="r-stay"></strong></div><div class="result">Verpflegung<strong id="r-food"></strong></div><div class="result">Transport<strong id="r-transport"></strong></div><div class="result">Aktivitäten<strong id="r-activities"></strong></div><div class="result">Flugtickets<strong id="r-flights"></strong></div><div class="result">Sonstige Ausgaben<strong id="r-extras"></strong></div></div><div class="big">Geschätzte Gesamtsumme<strong id="r-total"></strong></div><div class="grid"><div class="result">Kosten pro Reisendem<strong id="r-per"></strong></div><div class="result">Durchschnitt pro Person und Tag<strong id="r-daily"></strong></div></div></div></section><p class="muted">Dies ist ein Planungstool und kein Angebot. Geben Sie aktuelle Preise der Anbieter ein und prüfen Sie Steuern, Gebühren und Stornierungsbedingungen vor der Buchung.</p><section class="panel"><h2>Weiter planen</h2><p><a href="travel-essentials.html">Praktischer Ägypten-Reiseführer</a> · <a href="cairo-hotels.html">Hotelübersichten der Städte</a></p></section><footer><a href="../about.html">About Rahhal</a> · <a href="../privacy.html">Privacy</a> · <a href="../disclaimer.html">Disclaimer</a></footer></main><script>
+(function(){
+const form=document.getElementById("budget-form");
+const empty=document.getElementById("empty-message");
+const content=document.getElementById("result-content");
+const nf=new Intl.NumberFormat("de-DE",{maximumFractionDigits:0});
+const val=id=>{const x=Number(document.getElementById(id).value);return Number.isFinite(x)&&x>0?x:0};
+const money=n=>nf.format(Math.round(n))+" EGP";
+function calculate(){
+const travellers=Math.max(1,Math.floor(val("travellers")));
+const days=Math.max(1,Math.floor(val("days")));
+const nights=Math.max(0,Math.floor(val("nights")));
+const rooms=Math.max(0,Math.floor(val("rooms")));
+const stay=nights*rooms*val("hotel");
+const food=days*travellers*val("food");
+const transport=val("transport");
+const activities=travellers*val("activities");
+const flights=val("flights");
+const extras=val("extras");
+const entered=["hotel","food","transport","activities","flights","extras"].some(id=>document.getElementById(id).value.trim()!=="");
+if(!entered){empty.hidden=false;content.hidden=true;return}
+const total=stay+food+transport+activities+flights+extras;
+empty.hidden=true;content.hidden=false;
+document.getElementById("r-stay").textContent=money(stay);
+document.getElementById("r-food").textContent=money(food);
+document.getElementById("r-transport").textContent=money(transport);
+document.getElementById("r-activities").textContent=money(activities);
+document.getElementById("r-flights").textContent=money(flights);
+document.getElementById("r-extras").textContent=money(extras);
+document.getElementById("r-total").textContent=money(total);
+document.getElementById("r-per").textContent=money(total/travellers);
+document.getElementById("r-daily").textContent=money(total/(travellers*days));
+}
+form.addEventListener("input",calculate);
+form.addEventListener("submit",function(e){e.preventDefault();calculate()});
+form.addEventListener("reset",function(){setTimeout(calculate,0)});
+document.getElementById("print-btn").addEventListener("click",function(){window.print()});
+calculate();
+})();
+</script></body></html>
