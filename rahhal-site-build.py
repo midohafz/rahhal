@@ -163,7 +163,7 @@ AIRLINES = [
      {'ar': ('مصر للطيران', 'الناقل الوطني، وله أوسع شبكة رحلات داخلية.', 'القاهرة، شرم الشيخ، الغردقة، مرسى علم، الإسكندرية، الأقصر، العلمين، أسوان، أبو سمبل'),
       'en': ('EgyptAir', 'The national carrier, with the widest domestic network.', 'Cairo, Sharm El Sheikh, Hurghada, Marsa Alam, Alexandria, Luxor, El Alamein, Aswan, Abu Simbel'),
       'ru': ('EgyptAir', 'Национальный перевозчик с самой широкой сетью внутренних рейсов.', 'Каир, Шарм-эль-Шейх, Хургада, Марса-Алам, Александрия, Луксор, Эль-Аламейн, Асуан, Абу-Симбел')}),
-    ('Air Cairo', 'https://www.aircairo.com',
+    ('Air Cairo', 'https://aircairo.com/en-eg/homepage',
      {'ar': ('إير كايرو', 'شركة اقتصادية تابعة لمصر للطيران، تشغّل رحلات داخلية وإقليمية.', 'القاهرة، شرم الشيخ، الغردقة، مرسى علم، الأقصر، أسوان، أبو سمبل'),
       'en': ('Air Cairo', 'A low-cost airline owned by EgyptAir, running domestic and regional flights.', 'Cairo, Sharm El Sheikh, Hurghada, Marsa Alam, Luxor, Aswan, Abu Simbel'),
       'ru': ('Air Cairo', 'Лоукостер, принадлежащий EgyptAir, выполняет внутренние и региональные рейсы.', 'Каир, Шарм-эль-Шейх, Хургада, Марса-Алам, Луксор, Асуан, Абу-Симбел')}),
@@ -171,10 +171,10 @@ AIRLINES = [
      {'ar': ('النيل للطيران', 'شركة خاصة تركز على الرحلات الداخلية بين المدن السياحية.', 'القاهرة، شرم الشيخ، الغردقة، الأقصر، أسوان'),
       'en': ('Nile Air', 'A private airline focused on domestic flights between tourist cities.', 'Cairo, Sharm El Sheikh, Hurghada, Luxor, Aswan'),
       'ru': ('Nile Air', 'Частная авиакомпания, специализирующаяся на внутренних рейсах между туристическими городами.', 'Каир, Шарм-эль-Шейх, Хургада, Луксор, Асуан')}),
-    ('Nesma Airlines', 'https://www.nesmaairlines.com',
-     {'ar': ('نسمة للطيران', 'شركة مصرية تابعة لمجموعة نسمة السعودية، برحلات داخلية وإقليمية.', 'القاهرة، شرم الشيخ، الغردقة، الأقصر، أسوان، سوهاج'),
-      'en': ('Nesma Airlines', 'An Egyptian airline owned by Saudi Nesma Group, with domestic and regional flights.', 'Cairo, Sharm El Sheikh, Hurghada, Luxor, Aswan, Sohag'),
-      'ru': ('Nesma Airlines', 'Египетская авиакомпания саудовской группы Nesma с внутренними и региональными рейсами.', 'Каир, Шарм-эль-Шейх, Хургада, Луксор, Асуан, Сохаг')}),
+    ('Flyplus', 'https://www.flyplus.com/',
+     {'ar': ('Flyplus (نسمة سابقاً)', 'تغيّر اسم نسمة للطيران إلى Flyplus. تحقق من الوجهات والمواعيد والحجز مباشرة لدى الناقل.', 'تحقق من الوجهات الحالية لدى الشركة'),
+      'en': ('Flyplus (formerly Nesma Airlines)', 'Nesma Airlines has rebranded as Flyplus. Check current destinations and schedules directly with the carrier.', 'Check current destinations with the airline'),
+      'ru': ('Flyplus (ранее Nesma Airlines)', 'Авиакомпания Nesma Airlines сменила название на Flyplus. Проверяйте направления и расписание непосредственно у перевозчика.', 'Проверьте актуальные направления у авиакомпании')}),
 ]
 
 CSS = '''
