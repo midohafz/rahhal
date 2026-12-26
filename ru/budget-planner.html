@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Калькулятор бюджета поездки в Египет | Rahhal</title><meta name="description" content="Рассчитайте бюджет поездки в Египет на основе ваших цен на отели, питание, транспорт, развлечения и авиабилеты в египетских фунтах."><meta name="robots" content="index,follow"><link rel="canonical" href="https://rahhal-cn0.pages.dev/ru/budget-planner.html"><link rel="alternate" hreflang="ar" href="https://rahhal-cn0.pages.dev/budget-planner.html"><link rel="alternate" hreflang="en" href="https://rahhal-cn0.pages.dev/en/budget-planner.html"><link rel="alternate" hreflang="ru" href="https://rahhal-cn0.pages.dev/ru/budget-planner.html"><link rel="alternate" hreflang="de" href="https://rahhal-cn0.pages.dev/de/budget-planner.html"><meta property="og:title" content="Калькулятор бюджета поездки в Египет | Rahhal"><meta property="og:description" content="Рассчитайте бюджет поездки в Египет на основе ваших цен на отели, питание, транспорт, развлечения и авиабилеты в египетских фунтах."><style>
+:root{--bg:#f4f7f8;--surface:#fff;--ink:#142a32;--muted:#586b72;--line:#d8e2e6;--brand:#0b6e7a;--soft:#e4f1f2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Segoe UI",Tahoma,Arial,sans-serif}
+.wrap{max-width:900px;margin:auto;padding:20px 16px 48px}a{color:var(--brand)}nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.hero{background:linear-gradient(135deg,#0b4453,#0b6e7a);color:#fff;border-radius:18px;padding:24px;margin:14px 0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px}h2{font-size:22px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{display:block;font-weight:650;margin-bottom:6px}.field{min-width:0}
+input{width:100%;min-height:46px;border:1px solid #aebfc5;border-radius:9px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}
+input:focus{outline:3px solid #9bd7dc;outline-offset:1px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button{border:0;border-radius:9px;background:var(--brand);color:#fff;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}
+button.secondary{background:#e4eef0;color:#17333b}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.result{background:#f3f8f8;border:1px solid var(--line);border-radius:10px;padding:13px}
+.result strong{display:block;font-size:20px;margin-top:4px}
+.big{background:#e4f1f2;border:1px solid #c7e0e3;border-radius:12px;padding:16px;margin:14px 0}
+.big strong{font-size:28px;display:block}
+.muted{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:var(--muted);font-size:14px}
+@media(max-width:600px){h1{font-size:25px}.wrap{padding:14px 12px 32px}}
+@media print{body{background:#fff}.wrap{max-width:none}.actions,nav,footer{display:none}.panel{break-inside:avoid}}
+</style></head><body><main class="wrap"><nav><a href="../index.html">← Главная Rahhal</a><a href="../budget-planner.html">العربية</a><a href="../en/budget-planner.html">English</a><a href="../de/budget-planner.html">Deutsch</a></nav><header class="hero"><h1>Рассчитайте бюджет поездки в Египет</h1><p>Введите собственные оценки стоимости проживания, питания, транспорта и развлечений. Калькулятор покажет общую сумму и расходы на одного путешественника в египетских фунтах.</p></header><section class="panel"><form id="budget-form"><div class="grid"><div class="field"><label for="travellers">Количество путешественников</label><input id="travellers" name="travellers" type="number" min="1" step="1" value="2" required></div><div class="field"><label for="days">Дней поездки</label><input id="days" name="days" type="number" min="1" step="1" value="7" required></div><div class="field"><label for="nights">Ночей</label><input id="nights" name="nights" type="number" min="0" step="1" value="6" required></div><div class="field"><label for="rooms">Номеров</label><input id="rooms" name="rooms" type="number" min="0" step="1" value="1" required></div><div class="field"><label for="hotel">Цена номера за ночь (EGP)</label><input id="hotel" name="hotel" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="food">Питание на человека в день (EGP)</label><input id="food" name="food" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="transport">Общий местный транспорт (EGP)</label><input id="transport" name="transport" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="activities">Развлечения на человека за поездку (EGP)</label><input id="activities" name="activities" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="flights">Общая стоимость авиабилетов (EGP)</label><input id="flights" name="flights" type="number" min="0" step="0.01" value="" ></div><div class="field"><label for="extras">Прочие расходы (EGP)</label><input id="extras" name="extras" type="number" min="0" step="0.01" value="" ></div></div><div class="actions"><button type="submit">Рассчитать бюджет</button><button class="secondary" type="reset">Очистить оценки</button><button class="secondary" id="print-btn" type="button">Распечатать расчёт</button></div></form><p class="muted">Калькулятор работает только в вашем браузере. Данные не отправляются на сервер и не сохраняются; актуальные цены отелей и авиакомпаний не загружаются.</p></section><section class="panel" id="results" aria-live="polite"><h2>Оценка бюджета</h2><p class="muted" id="empty-message">Введите хотя бы одну оценку расходов, чтобы увидеть расчёт.</p><div id="result-content" hidden><div class="result-grid"><div class="result">Проживание<strong id="r-stay"></strong></div><div class="result">Питание<strong id="r-food"></strong></div><div class="result">Транспорт<strong id="r-transport"></strong></div><div class="result">Развлечения<strong id="r-activities"></strong></div><div class="result">Авиабилеты<strong id="r-flights"></strong></div><div class="result">Прочие расходы<strong id="r-extras"></strong></div></div><div class="big">Примерная общая сумма<strong id="r-total"></strong></div><div class="grid"><div class="result">Расходы на одного человека<strong id="r-per"></strong></div><div class="result">Средние расходы на человека в день<strong id="r-daily"></strong></div></div></div></section><p class="muted">Это инструмент планирования, а не коммерческое предложение. Вводите актуальные цены поставщиков и проверяйте налоги, сборы и правила отмены перед бронированием.</p><section class="panel"><h2>Продолжить планирование</h2><p><a href="travel-essentials.html">Практический путеводитель по Египту</a> · <a href="cairo-hotels.html">Отели по городам</a></p></section><footer><a href="../about.html">About Rahhal</a> · <a href="../privacy.html">Privacy</a> · <a href="../disclaimer.html">Disclaimer</a></footer></main><script>
+(function(){
+const form=document.getElementById("budget-form");
+const empty=document.getElementById("empty-message");
+const content=document.getElementById("result-content");
+const nf=new Intl.NumberFormat("ru-RU",{maximumFractionDigits:0});
+const val=id=>{const x=Number(document.getElementById(id).value);return Number.isFinite(x)&&x>0?x:0};
+const money=n=>nf.format(Math.round(n))+" EGP";
+function calculate(){
+const travellers=Math.max(1,Math.floor(val("travellers")));
+const days=Math.max(1,Math.floor(val("days")));
+const nights=Math.max(0,Math.floor(val("nights")));
+const rooms=Math.max(0,Math.floor(val("rooms")));
+const stay=nights*rooms*val("hotel");
+const food=days*travellers*val("food");
+const transport=val("transport");
+const activities=travellers*val("activities");
+const flights=val("flights");
+const extras=val("extras");
+const entered=["hotel","food","transport","activities","flights","extras"].some(id=>document.getElementById(id).value.trim()!=="");
+if(!entered){empty.hidden=false;content.hidden=true;return}
+const total=stay+food+transport+activities+flights+extras;
+empty.hidden=true;content.hidden=false;
+document.getElementById("r-stay").textContent=money(stay);
+document.getElementById("r-food").textContent=money(food);
+document.getElementById("r-transport").textContent=money(transport);
+document.getElementById("r-activities").textContent=money(activities);
+document.getElementById("r-flights").textContent=money(flights);
+document.getElementById("r-extras").textContent=money(extras);
+document.getElementById("r-total").textContent=money(total);
+document.getElementById("r-per").textContent=money(total/travellers);
+document.getElementById("r-daily").textContent=money(total/(travellers*days));
+}
+form.addEventListener("input",calculate);
+form.addEventListener("submit",function(e){e.preventDefault();calculate()});
+form.addEventListener("reset",function(){setTimeout(calculate,0)});
+document.getElementById("print-btn").addEventListener("click",function(){window.print()});
+calculate();
+})();
+</script></body></html>
