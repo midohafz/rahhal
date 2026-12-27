@@ -21,3 +21,6 @@
 
 /sitemap.xml
   Cache-Control: no-store, no-cache, must-revalidate
+
+/rahhal-sitemap.xml
+  Cache-Control: no-store, no-cache, must-revalidate
