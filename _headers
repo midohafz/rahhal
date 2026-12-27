@@ -18,3 +18,6 @@
 
 /manifest.json
   Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap.xml
+  Cache-Control: no-store, no-cache, must-revalidate
