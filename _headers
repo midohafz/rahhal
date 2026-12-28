@@ -22,5 +22,8 @@
 /sitemap.xml
   Cache-Control: no-store, no-cache, must-revalidate
 
+/sitemap-20261228.xml
+  Cache-Control: no-store, no-cache, must-revalidate
+
 /rahhal-sitemap.xml
   Cache-Control: no-store, no-cache, must-revalidate
