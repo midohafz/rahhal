@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rahhal-cn0.pages.dev/sitemap-20261228.xml
+Sitemap: https://rahhal-cn0.pages.dev/sitemap.xml
